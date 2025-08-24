@@ -1,0 +1,8 @@
+import random
+
+m = random.randint(1, 100)
+n = random.randint(1, 100)
+
+result = m * n
+
+print("The result of", m, "*", n, "is:", result)
